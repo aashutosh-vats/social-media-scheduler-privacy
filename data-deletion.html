@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Deletion Instructions - Social Media Scheduler</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            max-width: 800px; 
+            margin: 50px auto; 
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 { color: #1877f2; border-bottom: 3px solid #1877f2; padding-bottom: 10px; }
+        .step { 
+            background: #f0f2f5; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 8px;
+            border-left: 4px solid #1877f2;
+        }
+        .step h3 { margin-top: 0; color: #1877f2; }
+        .contact { 
+            background: #e7f3ff; 
+            padding: 20px; 
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #0084ff;
+        }
+        ul { padding-left: 20px; }
+        li { margin: 10px 0; }
+        a { color: #1877f2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .important { background: #fff3cd; padding: 15px; border-radius: 8px; border-left: 4px solid #ffc107; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <h1>🗑️ Data Deletion Instructions</h1>
+    <p>This page explains how to delete your data from Social Media Scheduler application.</p>
+    
+    <div class="step">
+        <h3>Step 1: Remove App Access from Facebook</h3>
+        <ol>
+            <li>Go to your <a href="https://www.facebook.com/settings?tab=applications" target="_blank">Facebook Settings → Apps and Websites</a></li>
+            <li>Find "Social Media Scheduler" in the list</li>
+            <li>Click "Remove" or "View and Edit"</li>
+            <li>Click "Remove App" and confirm</li>
+        </ol>
+        <p><strong>This immediately revokes the app's access to your Facebook data.</strong></p>
+    </div>
+    
+    <div class="step">
+        <h3>Step 2: Automatic Data Deletion</h3>
+        <p>Once you remove the app access, the following data is automatically deleted:</p>
+        <ul>
+            <li><strong>Access Tokens:</strong> Immediately invalidated by Facebook</li>
+            <li><strong>Session Data:</strong> Cleared from temporary storage</li>
+            <li><strong>Scheduled Posts:</strong> Removed from queue</li>
+            <li><strong>Page Connections:</strong> All connections are severed</li>
+        </ul>
+        <p><em>Note: This application stores all data in temporary session memory only. No permanent database is used.</em></p>
+    </div>
+
+    <div class="important">
+        <h3>⚡ Important Information</h3>
+        <p><strong>Data Storage Policy:</strong> Social Media Scheduler does not maintain a permanent database. All user data is stored in session memory and is automatically deleted when:</p>
+        <ul>
+            <li>You log out of the application</li>
+            <li>Your session expires (after 24 hours)</li>
+            <li>You revoke app access from Facebook</li>
+            <li>The server restarts</li>
+        </ul>
+    </div>
+    
+    <div class="step">
+        <h3>What Data We Collect:</h3>
+        <ul>
+            <li><strong>Facebook User ID:</strong> Used to identify your session</li>
+            <li><strong>Access Tokens:</strong> Temporary tokens to post on your behalf (session only)</li>
+            <li><strong>Page Information:</strong> Names and IDs of Pages you manage (not stored permanently)</li>
+            <li><strong>Post Content:</strong> Scheduled post text and media (stored temporarily until posted)</li>
+        </ul>
+    </div>
+
+    <div class="contact">
+        <h3>📧 Need Additional Help?</h3>
+        <p>If you have specific questions about data deletion or privacy:</p>
+        <p><strong>Email:</strong> <a href="mailto:privacy@yourdomain.com">privacy@yourdomain.com</a></p>
+        <p><strong>Response Time:</strong> Within 48 hours</p>
+        <p>In your email, please include your Facebook User ID for faster processing.</p>
+    </div>
+
+    <div class="step">
+        <h3>Confirmation</h3>
+        <p>After removing app access from Facebook:</p>
+        <ul>
+            <li>✅ All access tokens are immediately invalidated</li>
+            <li>✅ Session data is purged within minutes</li>
+            <li>✅ No residual data remains in our system</li>
+        </ul>
+        <p>You will not receive a confirmation email as no permanent record exists to confirm deletion from.</p>
+    </div>
+
+    <footer style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #ddd; text-align: center; color: #666;">
+        <p>Social Media Scheduler | Last Updated: October 2025</p>
+        <p><a href="https://developers.facebook.com/docs/facebook-login/permissions" target="_blank">Learn more about Facebook Data Policies</a></p>
+    </footer>
+</body>
+</html>
+```
+
+### Step 2: Upload to GitHub Pages
+
+**Option A: Using GitHub Website (No Git required)**
+
+1. **Go to GitHub:** https://github.com
+2. **Create a new repository:**
+   - Click the **"+"** icon → **"New repository"**
+   - Name: `social-media-scheduler-privacy`
+   - Make it **Public**
+   - Check **"Add a README file"**
+   - Click **"Create repository"**
+
+3. **Upload the HTML file:**
+   - Click **"Add file"** → **"Upload files"**
+   - Drag your `data-deletion.html` file
+   - Click **"Commit changes"**
+
+4. **Enable GitHub Pages:**
+   - Go to **Settings** (top menu)
+   - Scroll to **"Pages"** (left sidebar)
+   - Under **"Source"**, select **"main"** branch
+   - Click **"Save"**
+
+5. **Get Your URL:**
+   - Wait 1-2 minutes
+   - Your page will be live at:
+```
+   https://YOUR-USERNAME.github.io/social-media-scheduler-privacy/data-deletion.html
+```
+
+---
+
+### Step 3: Add URL to Meta App Dashboard
+
+1. Go to https://developers.facebook.com/apps
+2. Select your app
+3. Go to **Settings → Basic**
+4. Scroll to **"User Data Deletion"**
+5. Select **"Data Deletion Instructions URL"**
+6. Paste your GitHub Pages URL:
+```
+   https://YOUR-USERNAME.github.io/social-media-scheduler-privacy/data-deletion.html
+
+Click "Save Changes"
+
+✅ Facebook will validate this URL and accept it!
+
+🚀 Even Faster: Use a Free Static Hosting Service
+Option B: Netlify Drop (30 seconds!)
+
+Go to https://app.netlify.com/drop
+Drag and drop your data-deletion.html file
+Get instant URL like: https://random-name-123456.netlify.app/data-deletion.html
+Use this in Meta Dashboard
+
+Option C: Vercel
+
+Go to https://vercel.com
+Sign up (free)
+Click "Add New" → "Project"
+Drag your HTML file
+Deploy instantly
+Get URL like: https://your-project.vercel.app/data-deletion.html
+
+
+🎯 Using ngrok (If You Want to Test Callback Endpoint)
+If you want to keep the callback endpoint in your code:
+bash# Terminal 1: Start your server
+node server.js
+
+# Terminal 2: Start ngrok
+ngrok http 3000
+```
+
+Copy the HTTPS URL (like `https://abc123.ngrok-free.app`) and use:
+```
+https://abc123.ngrok-free.app/data-deletion
+But note: ngrok URLs change every time you restart (unless you have a paid account), so this is only for testing.
+
+📋 Summary
+Best Solution for You:
+
+✅ Create data-deletion.html file (copy the HTML above)
+✅ Upload to GitHub Pages or Netlify Drop (takes 2 minutes)
+✅ Add the public URL to Meta App Dashboard
+✅ Facebook will accept it immediately!
+
+Which option do you want to try? I can walk you through it step-by-step! 🚀RetryBGitHub PagesPerfect! Let's get your data deletion page on GitHub Pages. I'll walk you through it step-by-step.
+🚀 GitHub Pages Setup - Step by Step
+Step 1: Create the HTML File on Your Computer
+
+Open a text editor (Notepad, VS Code, or any editor)
+Copy this complete HTML code:
+
+html<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Deletion Instructions - Social Media Scheduler</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            max-width: 800px; 
+            margin: 50px auto; 
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 { color: #1877f2; border-bottom: 3px solid #1877f2; padding-bottom: 10px; }
+        .step { 
+            background: #f0f2f5; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 8px;
+            border-left: 4px solid #1877f2;
+        }
+        .step h3 { margin-top: 0; color: #1877f2; }
+        .contact { 
+            background: #e7f3ff; 
+            padding: 20px; 
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #0084ff;
+        }
+        ul { padding-left: 20px; }
+        li { margin: 10px 0; }
+        a { color: #1877f2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .important { background: #fff3cd; padding: 15px; border-radius: 8px; border-left: 4px solid #ffc107; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <h1>🗑️ Data Deletion Instructions</h1>
+    <p>This page explains how to delete your data from Social Media Scheduler application.</p>
+    
+    <div class="step">
+        <h3>Step 1: Remove App Access from Facebook</h3>
+        <ol>
+            <li>Go to your <a href="https://www.facebook.com/settings?tab=applications" target="_blank">Facebook Settings → Apps and Websites</a></li>
+            <li>Find "Social Media Scheduler" in the list</li>
+            <li>Click "Remove" or "View and Edit"</li>
+            <li>Click "Remove App" and confirm</li>
+        </ol>
+        <p><strong>This immediately revokes the app's access to your Facebook data.</strong></p>
+    </div>
+    
+    <div class="step">
+        <h3>Step 2: Automatic Data Deletion</h3>
+        <p>Once you remove the app access, the following data is automatically deleted:</p>
+        <ul>
+            <li><strong>Access Tokens:</strong> Immediately invalidated by Facebook</li>
+            <li><strong>Session Data:</strong> Cleared from temporary storage</li>
+            <li><strong>Scheduled Posts:</strong> Removed from queue</li>
+            <li><strong>Page Connections:</strong> All connections are severed</li>
+        </ul>
+        <p><em>Note: This application stores all data in temporary session memory only. No permanent database is used.</em></p>
+    </div>
+
+    <div class="important">
+        <h3>⚡ Important Information</h3>
+        <p><strong>Data Storage Policy:</strong> Social Media Scheduler does not maintain a permanent database. All user data is stored in session memory and is automatically deleted when:</p>
+        <ul>
+            <li>You log out of the application</li>
+            <li>Your session expires (after 24 hours)</li>
+            <li>You revoke app access from Facebook</li>
+            <li>The server restarts</li>
+        </ul>
+    </div>
+    
+    <div class="step">
+        <h3>What Data We Collect:</h3>
+        <ul>
+            <li><strong>Facebook User ID:</strong> Used to identify your session</li>
+            <li><strong>Access Tokens:</strong> Temporary tokens to post on your behalf (session only)</li>
+            <li><strong>Page Information:</strong> Names and IDs of Pages you manage (not stored permanently)</li>
+            <li><strong>Post Content:</strong> Scheduled post text and media (stored temporarily until posted)</li>
+        </ul>
+    </div>
+
+    <div class="contact">
+        <h3>📧 Need Additional Help?</h3>
+        <p>If you have specific questions about data deletion or privacy:</p>
+        <p><strong>Email:</strong> <a href="mailto:privacy@example.com">privacy@example.com</a></p>
+        <p><strong>Response Time:</strong> Within 48 hours</p>
+        <p>In your email, please include your Facebook User ID for faster processing.</p>
+    </div>
+
+    <div class="step">
+        <h3>Confirmation</h3>
+        <p>After removing app access from Facebook:</p>
+        <ul>
+            <li>✅ All access tokens are immediately invalidated</li>
+            <li>✅ Session data is purged within minutes</li>
+            <li>✅ No residual data remains in our system</li>
+        </ul>
+        <p>You will not receive a confirmation email as no permanent record exists to confirm deletion from.</p>
+    </div>
+
+    <footer style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #ddd; text-align: center; color: #666;">
+        <p>Social Media Scheduler | Last Updated: October 2025</p>
+        <p><a href="https://developers.facebook.com/docs/facebook-login/permissions" target="_blank">Learn more about Facebook Data Policies</a></p>
+    </footer>
+</body>
+</html>
